@@ -1,0 +1,1 @@
+- vulkan_tf: a `model_type` the engine does not know is refused with `UnsupportedModelType` instead of being served as a Qwen3.5 hybrid; the absent-key default and every recognised type are unchanged (#6325, fixes #6298).
